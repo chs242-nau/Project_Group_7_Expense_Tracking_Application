@@ -31,7 +31,7 @@ export default function Detail() {
       <h2>Detailed View</h2>
       {error && <p style={{ color: 'red' }}>{error}</p>}
 
-      <table border="1" cellPadding="4">
+      <table border="1" cellPadding="4" className='detail-table'>
         <thead>
           <tr>
             <th>#</th>
@@ -52,8 +52,8 @@ export default function Detail() {
               <td>{e.category}</td>
               <td>{e.expense_date}</td>
               <td>{e.description}</td>
-              <td><Link to={`/edit-entry/${e.id}`} title="Edit">Edit</Link></td>
-              <td><button onClick={() => remove(e.id)} title="Delete">X</button></td>
+              <td><Link  id='edit' to={`/edit-entry/${e.id}`} title="Edit">Edit</Link></td>
+              <td><button id='delete' onClick={() => remove(e.id)} title="Delete">X</button></td>
             </tr>
           ))}
           {expenses.length === 0 && (

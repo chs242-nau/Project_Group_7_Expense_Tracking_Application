@@ -60,7 +60,8 @@ export default function EntryForm({ initial, onSubmit, onCancel, submitLabel = '
   };
 
   return (
-    <form onSubmit={handleSubmit}>
+    <div className='add-entry-container'>
+      <form className='add-entry-form' onSubmit={handleSubmit}>
       <p>
         <label>
           Amount: <input type="number" step="0.01" min="0.01" required value={amount}
@@ -121,5 +122,7 @@ export default function EntryForm({ initial, onSubmit, onCancel, submitLabel = '
       )}
       {error && <p style={{color: 'red'}}>{error}</p>}
     </form>
+  </div>
+    
   );
 }

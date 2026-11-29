@@ -7,7 +7,7 @@ export default function AddEntry() {
   const navigate = useNavigate();
 
   return (
-    <div>
+    <div className='add-entry'>
       <Header back />
       <h2>Add Entry</h2>
       <EntryForm
