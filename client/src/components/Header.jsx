@@ -12,7 +12,7 @@ export default function Header({ back = false }) {
           <button id='back-button' onClick={() => navigate(-1)}>Back</button>
         ) : (
           <nav>
-            <Link to="/add-entry">Add</Link> | <Link to="/visual">Visual (PHASE2)</Link> | <Link to="/detail">Detail</Link>
+            <Link to="/add-entry">Add</Link> | <Link to="/visual">Visual</Link> | <Link to="/detail">Detail</Link>
           </nav>
         )}
       </div>
